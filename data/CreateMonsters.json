@@ -1,0 +1,9 @@
+{
+    "monsterData":{
+        "Name": "Andres",
+        "HP":"80",
+        "Attack": "90",
+        "Speed": "75",
+        "Defense": "80"
+    }
+}

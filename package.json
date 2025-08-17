@@ -1,0 +1,24 @@
+{
+  "name": "automation_fs_tech_test",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aecbanegas/automation_fs_tech_test.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/aecbanegas/automation_fs_tech_test/issues"
+  },
+  "homepage": "https://github.com/aecbanegas/automation_fs_tech_test#readme",
+  "description": "",
+  "devDependencies": {
+    "@playwright/test": "^1.54.2",
+    "@types/node": "^24.3.0"
+  }
+}

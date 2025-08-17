@@ -1,0 +1,16 @@
+export const CREATE_SELECTORS = {
+    createTitle: 'monster-list-title',
+    monsterOne: 'monster-1',
+    monsterTwo: 'monster-2',
+    monsterThree: 'monster-3',
+    monsterFour: 'monster-4',
+    monsterFive: 'monster-5',
+    nameInput: 'Name',
+    monsterHP: 'hp-value',
+    monsterAttack: 'attack-value',
+    monsterDefense: 'defense-value',
+    monsterSpeed: 'speed-value',
+    createButton: 'btn-create-monster',
+    favoriteButton: 'favorite-btn',
+    deleteButton: 'btn-delete',
+}
